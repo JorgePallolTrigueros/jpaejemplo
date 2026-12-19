@@ -1,14 +1,13 @@
 package modelo.beans;
 
 import java.io.Serializable;
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.util.Date;
 import java.util.List;
 
-
 /**
  * The persistent class for the pedidos database table.
- * 
+ *
  */
 @Entity
 @Table(name="pedidos")
@@ -123,13 +122,5 @@ public class Pedido implements Serializable {
 			return false;
 		return true;
 	}
-
-	@Override
-	public String toString() {
-		return "Pedido [idPedido=" + idPedido + ", domicilioEntrega=" + domicilioEntrega + ", estado=" + estado
-				+ ", fechaAlta=" + fechaAlta + ", cliente=" + cliente + "]";
-	}
-	
-	
 
 }

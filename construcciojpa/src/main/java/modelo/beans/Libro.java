@@ -1,13 +1,12 @@
 package modelo.beans;
 
 import java.io.Serializable;
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.math.BigDecimal;
-
 
 /**
  * The persistent class for the libros database table.
- * 
+ *
  */
 @Entity
 @Table(name="libros")
@@ -22,6 +21,7 @@ public class Libro implements Serializable {
 
 	private int paginas;
 
+	@Column(precision=10,scale=2)
 	private BigDecimal precio;
 
 	private String titulo;
@@ -83,12 +83,6 @@ public class Libro implements Serializable {
 	}
 
 	@Override
-	public String toString() {
-		return "Libro [isbn=" + isbn + ", autor=" + autor + ", paginas=" + paginas + ", precio=" + precio + ", titulo="
-				+ titulo + ", tema=" + tema + "]";
-	}
-
-	@Override
 	public int hashCode() {
 		final int prime = 31;
 		int result = 1;
@@ -108,5 +102,4 @@ public class Libro implements Serializable {
 		return true;
 	}
 
-	
 }

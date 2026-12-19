@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jpaejemplo · Librería</title>
+  <link rel="icon" href="arte/sello.svg">
+  <link rel="stylesheet" href="libreria.css">
+  <script defer src="modo.js"></script>
+  <script defer src="libreria.js"></script>
+</head>
+<body>
+  <header>
+    <a class="marca" href="./index.html"><img src="arte/sello.svg" alt="" width="42" height="42">Librería</a>
+    <a href="../../proyectos.html" id="volver" hidden>← Portfolio</a>
+    <button id="cuenta" hidden>Entrar</button>
+    <button id="bolsa" class="tinta">Cesta (0)</button>
+  </header>
+  <main>
+    <div class="entrada"><div><p class="rotulo">jpaejemplo &nbsp; / &nbsp; Selección editorial</p><h1>Entre páginas<span>.</span></h1></div>
+      <label class="buscar"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="busca" aria-label="Buscar por título o autor" placeholder="Título o autor" maxlength="140"></label>
+    </div>
+    <div class="barra"><nav aria-label="Temas"></nav><p id="recuento" role="status">Cargando libros…</p></div>
+    <section id="catalogo" aria-label="Catálogo"></section>
+    <noscript>Activa JavaScript para consultar la librería.</noscript>
+  </main>
+  <footer><span>jpaejemplo · Jorge Pallol Trigueros</span><span id="nota"></span></footer>
+  <dialog aria-labelledby="nombre"><div class="barra"><h2 id="nombre"></h2><button id="cerrar" aria-label="Cerrar">×</button></div><div id="detalle"></div><p role="alert" id="error"></p></dialog>
+  <div id="aviso" role="status"></div>
+</body>
+</html>
