@@ -1,0 +1,74 @@
+[
+  {
+    "isbn": 9788400000004,
+    "titulo": "La casa del viento",
+    "autor": "Nora Ruiz",
+    "paginas": 288,
+    "precio": 18.5,
+    "tema": "Narrativa",
+    "temaId": 1
+  },
+  {
+    "isbn": 9788400000011,
+    "titulo": "Luz oblicua",
+    "autor": "Ciro Gil",
+    "paginas": 140,
+    "precio": 24,
+    "tema": "Arte",
+    "temaId": 2
+  },
+  {
+    "isbn": 9788400000028,
+    "titulo": "Los días lentos",
+    "autor": "Ariadna Mora",
+    "paginas": 96,
+    "precio": 12.95,
+    "tema": "Poesía",
+    "temaId": 3
+  },
+  {
+    "isbn": 9788400000035,
+    "titulo": "El último tranvía",
+    "autor": "Julio Vega",
+    "paginas": 368,
+    "precio": 21.5,
+    "tema": "Narrativa",
+    "temaId": 1
+  },
+  {
+    "isbn": 9788400000042,
+    "titulo": "Formas de mirar",
+    "autor": "Lucía Lago",
+    "paginas": 192,
+    "precio": 28,
+    "tema": "Arte",
+    "temaId": 2
+  },
+  {
+    "isbn": 9788400000059,
+    "titulo": "Mares de papel",
+    "autor": "Azahara del Río",
+    "paginas": 120,
+    "precio": 14,
+    "tema": "Poesía",
+    "temaId": 3
+  },
+  {
+    "isbn": 9788400000066,
+    "titulo": "Una silla vacía",
+    "autor": "Pablo Costa",
+    "paginas": 226,
+    "precio": 16.9,
+    "tema": "Narrativa",
+    "temaId": 1
+  },
+  {
+    "isbn": 9788400000073,
+    "titulo": "El color del ruido",
+    "autor": "Ada Nieves",
+    "paginas": 156,
+    "precio": 26.5,
+    "tema": "Arte",
+    "temaId": 2
+  }
+]

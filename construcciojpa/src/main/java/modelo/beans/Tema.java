@@ -1,12 +1,11 @@
 package modelo.beans;
 
 import java.io.Serializable;
-import javax.persistence.*;
-
+import jakarta.persistence.*;
 
 /**
  * The persistent class for the temas database table.
- * 
+ *
  */
 @Entity
 @Table(name="temas")
@@ -69,12 +68,5 @@ public class Tema implements Serializable {
 			return false;
 		return true;
 	}
-
-	@Override
-	public String toString() {
-		return "Tema [idTema=" + idTema + ", abreviatura=" + abreviatura + ", descripcion=" + descripcion + "]";
-	}
-	
-	
 
 }

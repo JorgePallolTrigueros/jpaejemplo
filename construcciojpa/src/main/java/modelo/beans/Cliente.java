@@ -1,13 +1,12 @@
 package modelo.beans;
 
 import java.io.Serializable;
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.util.Date;
-
 
 /**
  * The persistent class for the clientes database table.
- * 
+ *
  */
 @Entity
 @Table(name="clientes")
@@ -28,6 +27,7 @@ public class Cliente implements Serializable {
 
 	private String nombre;
 
+	@Column(length=255, nullable=false)
 	private String password;
 
 	@Column(name="TIPO_CLIENTE")
@@ -93,12 +93,6 @@ public class Cliente implements Serializable {
 	}
 
 	@Override
-	public String toString() {
-		return "Cliente [usuario=" + usuario + ", apellidos=" + apellidos + ", direccion=" + direccion + ", fechaAlta="
-				+ fechaAlta + ", nombre=" + nombre + ", password=" + password + ", tipoCliente=" + tipoCliente + "]";
-	}
-
-	@Override
 	public int hashCode() {
 		final int prime = 31;
 		int result = 1;
@@ -120,7 +114,5 @@ public class Cliente implements Serializable {
 			return false;
 		return true;
 	}
-	
-	
 
 }

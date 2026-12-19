@@ -1,13 +1,12 @@
 package modelo.beans;
 
 import java.io.Serializable;
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.math.BigDecimal;
-
 
 /**
  * The persistent class for the lineas_pedido database table.
- * 
+ *
  */
 @Entity
 @Table(name="lineas_pedido")
@@ -22,7 +21,7 @@ public class LineasPedido implements Serializable {
 
 	private int cantidad;
 
-	@Column(name="PRECIO_VENTA")
+	@Column(name="PRECIO_VENTA", precision=10, scale=2)
 	private BigDecimal precioVenta;
 
 	//uni-directional many-to-one association to Libro
@@ -100,12 +99,5 @@ public class LineasPedido implements Serializable {
 			return false;
 		return true;
 	}
-
-	@Override
-	public String toString() {
-		return "LineasPedido [idLineas=" + idLineas + ", cantidad=" + cantidad + ", precioVenta=" + precioVenta + "]";
-	}
-	
-	
 
 }
